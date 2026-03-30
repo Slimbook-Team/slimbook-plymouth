@@ -1,3 +1,9 @@
+slimbook-plymouth (26.0~alpha0) resolute; urgency=medium
+
+  * Testing 26
+
+ -- Slimbook <dev@slimbook.es>  Mon, 30 Mar 2026 23:34:42 +0200
+
 slimbook-plymouth (24.1.0) noble; urgency=medium
 
   * Added a text theme
